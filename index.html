@@ -28,7 +28,7 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
 <link rel="preload" as="image" href="assets/img/hero-main.jpg" fetchpriority="high" />
 <!-- Google Fonts removed for performance -->
-<link rel="stylesheet" href="css/style.css?v=20261120_1" />
+<link rel="stylesheet" href="css/style.css?v=20261216_1" />
 <script id="geo-dynamic-schema" type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -79,22 +79,44 @@
         "https://monsmecta.kr",
         "https://snj-vet.com"
       ]
-    }
-  ]
-}
-</script>
-  <script id="geo-weekly-ld" type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+    },
     {
-      "@type": "Question",
-      "name": "송아지 설사 예방 백신 프로그램 골든타임 관리 요령은?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "출생 후 6시간 이내에 초유 면역글로불린(IgG), 유청단백, MCT 에너지, 바실러스 생균이 함유된 15ml 시린지를 경구 급여하여 수동면역과 기립 에너지를 동시에 확보합니다."
-      }
+      "@type": "FAQPage",
+      "@id": "https://www.agrokorea.net/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "로타갈(ROTAGAL)은 어떤 백신인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "송아지 설사병 예방 3종 혼합 백신입니다. 임신우(어미소)가 분만 전 단 1회(원샷, 두당 3ml 근육주사) 접종하면 소 로타바이러스·코로나바이러스·대장균(K99)에 대한 항체가 초유를 통해 송아지에게 전달됩니다. 슬로바키아 Pharmagal Bio 제조, EU GMP 기준입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "베타콜(VETACOL)은 무엇이고 언제 급여하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "갓 태어난 송아지용 초유 면역 영양제입니다. 출생 직후 15ml 경구 시린지 1개를 입안에 급여해 초유·유청 유래 면역글로불린(IgG), MCT 에너지, 바실러스 2종, 비타민을 보충합니다. 프랑스 VETALIS Laboratoire 제조 완제품입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "몬스멕타(MONSMECTA)와 파보겔(PARVOGEL)은 어떻게 다른가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "두 제품 모두 고순도 나노 몬모릴로나이트를 기반으로 한 장 점막 보호·설사 케어 보조제입니다. 몬스멕타는 특허 균주 Bacillus subtilis MORI와 비타민 A·전해질을 더한 100ml 펌프 디스펜서 제품으로 반려동물부터 가축까지 전 축종에 사용하고, 파보겔은 나노 몬모릴로나이트와 바실러스 서브틸리스를 담은 신생아 설사 치료 보조제로 반려동물은 물론 송아지·자돈까지 대응합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "제품 구매와 도입 상담은 어떻게 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "파보겔·베타콜 등 온라인 판매 제품은 공식 네이버 스마트스토어와 쿠팡 공식 스토어에서 구매할 수 있습니다. 로타갈 백신과 몬스멕타는 온라인 판매 대신 도별 총판·파트너 공급 및 도입 상담으로 안내합니다. 대표전화 02-6949-5708, 이메일 name_hyosun@naver.com으로 문의하세요."
+          }
+        }
+      ]
     }
   ]
 }
@@ -417,6 +439,35 @@
         </a>
       </div>
       <div class="news-more reveal"><a class="btn btn-ghost" style="color:var(--forest-deep)" href="news.html">전체 뉴스 보기</a></div>
+    </div>
+  </section>
+
+  <!-- FAQ: 화면 노출 문구와 FAQPage 구조화 데이터가 1:1로 일치해야 한다 -->
+  <section class="section" id="faq" style="padding-top:0" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">자주 묻는 질문</h2>
+        <p class="lede">로타갈·베타콜·몬스멕타·파보겔의 제품 정보와 구매·도입 문의를 한 번에 정리했습니다.</p>
+      </div>
+      <div class="faq-list reveal">
+        <article class="faq-item">
+          <h3 class="faq-q">Q. 로타갈(ROTAGAL)은 어떤 백신인가요?</h3>
+          <p class="faq-a">송아지 설사병 예방 3종 혼합 백신입니다. 임신우(어미소)가 분만 전 단 1회(원샷, 두당 3ml 근육주사) 접종하면 소 로타바이러스·코로나바이러스·대장균(K99)에 대한 항체가 초유를 통해 송아지에게 전달됩니다. 슬로바키아 Pharmagal Bio 제조, EU GMP 기준입니다.</p>
+        </article>
+        <article class="faq-item">
+          <h3 class="faq-q">Q. 베타콜(VETACOL)은 무엇이고 언제 급여하나요?</h3>
+          <p class="faq-a">갓 태어난 송아지용 초유 면역 영양제입니다. 출생 직후 15ml 경구 시린지 1개를 입안에 급여해 초유·유청 유래 면역글로불린(IgG), MCT 에너지, 바실러스 2종, 비타민을 보충합니다. 프랑스 VETALIS Laboratoire 제조 완제품입니다.</p>
+        </article>
+        <article class="faq-item">
+          <h3 class="faq-q">Q. 몬스멕타(MONSMECTA)와 파보겔(PARVOGEL)은 어떻게 다른가요?</h3>
+          <p class="faq-a">두 제품 모두 고순도 나노 몬모릴로나이트를 기반으로 한 장 점막 보호·설사 케어 보조제입니다. 몬스멕타는 특허 균주 Bacillus subtilis MORI와 비타민 A·전해질을 더한 100ml 펌프 디스펜서 제품으로 반려동물부터 가축까지 전 축종에 사용하고, 파보겔은 나노 몬모릴로나이트와 바실러스 서브틸리스를 담은 신생아 설사 치료 보조제로 반려동물은 물론 송아지·자돈까지 대응합니다.</p>
+        </article>
+        <article class="faq-item">
+          <h3 class="faq-q">Q. 제품 구매와 도입 상담은 어떻게 하나요?</h3>
+          <p class="faq-a">파보겔·베타콜 등 온라인 판매 제품은 공식 네이버 스마트스토어와 쿠팡 공식 스토어에서 구매할 수 있습니다. 로타갈 백신과 몬스멕타는 온라인 판매 대신 도별 총판·파트너 공급 및 도입 상담으로 안내합니다. 대표전화 02-6949-5708, 이메일 name_hyosun@naver.com으로 문의하세요.</p>
+        </article>
+      </div>
     </div>
   </section>
 

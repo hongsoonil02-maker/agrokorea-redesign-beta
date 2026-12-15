@@ -22,6 +22,109 @@
 
 <!-- Google Fonts removed for performance -->
 <link rel="stylesheet" href="../css/style.css?v=20261120_1" />
+<!-- Structured Data: Product + Breadcrumb (제품 엔티티를 한국아그로 허브 #organization과 연결) -->
+<script id="product-schema" type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.agrokorea.net/#organization",
+      "name": "㈜한국아그로",
+      "url": "https://www.agrokorea.net/"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.agrokorea.net/products/rotagal.html#product",
+      "name": "ROTAGAL® (로타갈) — 송아지 설사병 예방 3종 혼합 백신",
+      "alternateName": [
+        "Rotagal",
+        "로타갈"
+      ],
+      "url": "https://www.agrokorea.net/products/rotagal.html",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.agrokorea.net/products/rotagal.html"
+      },
+      "image": [
+        "https://www.agrokorea.net/assets/img/og-image.jpg"
+      ],
+      "description": "유럽 파마갈(Pharmagal)사 직수입 프리미엄 송아지 설사병 예방백신. 임신우 분만 전 단 1회(원샷) 접종으로 소 로타바이러스·코로나바이러스·대장균(K99)에 의한 송아지 설사병을 예방하고 초유를 통해 송아지에게 면역이 전달됩니다.",
+      "category": "동물용 의약품 > 가축 백신",
+      "brand": {
+        "@type": "Brand",
+        "name": "ROTAGAL (로타갈)"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "한우·젖소 번식 농가, 수의사"
+      },
+      "sameAs": [
+        "https://rotagal.kr/"
+      ],
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "효능·효과",
+          "value": "임신 소 접종을 통한 소 로타바이러스감염증·코로나바이러스감염증·대장균(K99)에 의한 송아지 설사병 예방"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "접종 시기·방법",
+          "value": "임신우 분만 전 단 1회 접종(원샷), 어미소 두당 3ml 근육접종"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "제조소 승인번호",
+          "value": "SK 82024 (슬로바키아, EU GMP)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "수입·공급",
+          "value": "㈜한국아그로"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "포장 단위",
+          "value": "15ml (5두분)"
+        }
+      ],
+      "manufacturer": {
+        "@type": "Organization",
+        "name": "Pharmagal Bio, s.r.o.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "SK"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.agrokorea.net/products/rotagal.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://www.agrokorea.net/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "핵심 제품",
+          "item": "https://www.agrokorea.net/#flagship"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ROTAGAL",
+          "item": "https://www.agrokorea.net/products/rotagal.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body class="p-rotagal">
 <a class="skip-link" href="#main">본문 바로가기</a>

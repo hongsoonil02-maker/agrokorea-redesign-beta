@@ -22,6 +22,96 @@
 
 <!-- Google Fonts removed for performance -->
 <link rel="stylesheet" href="../css/style.css?v=20261120_1" />
+<!-- Structured Data: Product + Breadcrumb (제품 엔티티를 한국아그로 허브 #organization과 연결) -->
+<script id="product-schema" type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.agrokorea.net/#organization",
+      "name": "㈜한국아그로",
+      "url": "https://www.agrokorea.net/"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://www.agrokorea.net/products/parvogel.html#product",
+      "name": "PARVOGEL (파보겔) — 신생아 설사 치료 보조제",
+      "alternateName": [
+        "Parvogel",
+        "파보겔"
+      ],
+      "url": "https://www.agrokorea.net/products/parvogel.html",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.agrokorea.net/products/parvogel.html"
+      },
+      "image": [
+        "https://www.agrokorea.net/assets/img/og-image.jpg"
+      ],
+      "description": "고순도 초미세 나노 몬모릴로나이트와 바실러스 서브틸리스를 담은 신생아 설사 치료 보조제. 개·고양이·반려조류·소동물·특수동물부터 송아지·자돈까지 폭넓은 축종의 장 점막 보호와 급성 설사 케어에 사용합니다.",
+      "category": "동물용 보조사료 > 설사 치료 보조제",
+      "brand": {
+        "@type": "Brand",
+        "name": "PARVOGEL (파보겔)"
+      },
+      "audience": {
+        "@type": "PeopleAudience",
+        "audienceType": "반려동물 보호자, 수의사, 축산 농가"
+      },
+      "sameAs": [
+        "https://parvogel.kr/"
+      ],
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "주요 성분",
+          "value": "고순도 초미세 나노 몬모릴로나이트, 바실러스 서브틸리스"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "적용 대상",
+          "value": "개·고양이·반려조류(앵무새)·소동물(햄스터·기니피그)·특수동물(도롱뇽·파충류·양서류), 송아지·자돈"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "판매",
+          "value": "쿠팡·네이버쇼핑 공식 판매 (parvogel.kr 안내)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "판매·공급",
+          "value": "㈜한국아그로"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.agrokorea.net/products/parvogel.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://www.agrokorea.net/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "핵심 제품",
+          "item": "https://www.agrokorea.net/#flagship"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "PARVOGEL",
+          "item": "https://www.agrokorea.net/products/parvogel.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body class="p-parvogel">
 <a class="skip-link" href="#main">본문 바로가기</a>
