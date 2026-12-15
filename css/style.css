@@ -1943,3 +1943,16 @@ html.a11y-focus-ring *:focus-visible {
   }
 }
 
+
+/* ==========================================================================
+   FAQ (AEO) — 홈 화면 FAQ 섹션. FAQPage 구조화 데이터와 문구를 1:1로 맞춘다.
+   ========================================================================== */
+.faq-list{display:grid;gap:14px;max-width:920px;margin:0 auto}
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+.faq-q{margin:0 0 10px;font-family:var(--sans);font-size:17px;font-weight:800;line-height:1.5;letter-spacing:-.01em;color:var(--forest-deep);word-break:keep-all}
+.faq-a{margin:0;font-size:15.5px;line-height:1.8;color:var(--ink);word-break:keep-all}
+@media (max-width:640px){
+  .faq-item{padding:18px 18px}
+  .faq-q{font-size:15.5px}
+  .faq-a{font-size:14.5px}
+}
