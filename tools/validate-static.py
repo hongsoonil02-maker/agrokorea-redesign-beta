@@ -53,7 +53,8 @@ def pages():
     for dp, dn, fn in os.walk(ROOT):
         dn[:] = [d for d in dn if d not in SKIP]
         for f in fn:
-            if f.endswith('.html'):
+            # 네이버 서치어드바이저 소유확인용 평문 파일은 검사 대상이 아니다
+            if f.endswith('.html') and not f.startswith('naver'):
                 out.append(os.path.join(dp, f))
     return sorted(out)
 
