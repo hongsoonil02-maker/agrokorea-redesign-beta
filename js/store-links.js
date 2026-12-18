@@ -1,13 +1,17 @@
 (function () {
   "use strict";
 
+  // 2026-12-18 점검: 기존 네이버 스마트스토어(smartstore.naver.com/petschury)는
+  // 2026-12-14 폐쇄되었고 2027-01-15 새 이름으로 재오픈 예정이다. 재오픈 전까지
+  // 스마트스토어로 보내지 않고, 구매 버튼은 각 제품 공식 브랜드몰로 연결한다.
+  // 새 스토어가 열리면 아래 naver 값만 채우면 된다.
   var STORES = [
     {
       key: "rotagal",
       name: "ROTAGAL® 로타갈",
       desc: { ko: "임신우 원샷 접종으로 송아지 설사병 3중 예방하는 EU GMP 백신", en: "EU GMP one-shot vaccine preventing calf diarrhea" },
       accent: "#d95d39",
-      naver: "https://smartstore.naver.com/petschury/profile",
+      naver: "",
       coupang: "",
       site: "https://rotagal.kr"
     },
@@ -16,7 +20,7 @@
       name: "VETACOL 베타콜",
       desc: { ko: "출생 직후 골든타임을 채우는 초유 면역 영양제 · 15ml 시린지", en: "Colostrum immune nutrition for newborns · 15 ml syringe" },
       accent: "#dfa32b",
-      naver: "https://smartstore.naver.com/petschury/profile",
+      naver: "",
       coupang: "",
       site: "https://vetacol.kr"
     },
@@ -25,7 +29,7 @@
       name: "PARVOGEL 파보겔",
       desc: { ko: "모든 동물 신생아 설사 케어 나노 몬모릴로나이트 보조제", en: "Nano montmorillonite anti-diarrheal support for newborns" },
       accent: "#7a5fc0",
-      naver: "https://smartstore.naver.com/petschury/profile",
+      naver: "",
       coupang: "",
       site: "https://parvogel.kr"
     },
@@ -93,30 +97,5 @@
     });
   }
 
-  function renderStoreStrip() {
-    var strip = document.querySelector("[data-store-strip]");
-    if (!strip) { return; }
-    strip.innerHTML =
-      '<a class="store-banner" href="https://smartstore.naver.com/petschury/profile" target="_blank" rel="noopener">' +
-      '<span class="store-banner-icon" aria-hidden="true">N</span>' +
-      '<span class="store-banner-copy"><strong>' +
-      (lang === "ko" ? "한국아그로 네이버 스마트스토어" : "Korea Agro Naver Smart Store") +
-      '</strong><span>' +
-      (lang === "ko" ? "구매 가능한 제품과 실시간 가격·재고를 한 곳에서 확인하세요." : "Check available products, current prices, and stock in one place.") +
-      '</span></span><span class="store-banner-action">' +
-      (lang === "ko" ? "스토어 방문" : "Visit store") +
-      ' <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>';
-    var section = strip.closest("section[hidden]");
-    if (section) { section.removeAttribute("hidden"); }
-    if ("IntersectionObserver" in window) {
-      Array.prototype.forEach.call(strip.querySelectorAll(".reveal"), function (el) { el.classList.add("in"); });
-      var head = section && section.querySelector(".section-head.reveal");
-      if (head) { head.classList.add("in"); }
-      var note = section && section.querySelector("[data-store-note]");
-      if (note && note.classList.contains("reveal")) { note.classList.add("in"); }
-    }
-  }
-
   renderBuyBoxes();
-  renderStoreStrip();
 })();
