@@ -52,9 +52,9 @@ for (const f of files) {
     [html.includes("apple-touch-icon"), `${f}: apple icon linked`],
     [html.includes("menuOpen"), `${f}: mobile menu included`]
   ];
-  const storeUrl = "https://smartstore.naver.com/petschury/profile";
-  const storeLinkCount = html.split(`href="${storeUrl}"`).length - 1;
-  checks.push([storeLinkCount >= 2, `${f}: smart store linked in desktop and mobile navigation`]);
+  // 폐쇄된 구 스마트스토어(petschury) 링크가 HTML에 다시 들어오지 않았는지 확인 (PR #9에서 제거)
+  const deadStoreUrl = "smartstore.naver.com/petschury";
+  checks.push([!html.includes(deadStoreUrl), `${f}: no closed smartstore link`]);
   const jsonld = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
   if (jsonld) {
     try { JSON.parse(jsonld[1]); checks.push([true, `${f}: JSON-LD valid`]); }
