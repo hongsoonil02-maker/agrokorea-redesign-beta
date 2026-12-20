@@ -272,4 +272,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.agrokorea.net/en/terms.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.agrokorea.net/en/terms.html" />
   </url>
+  <url>
+    <loc>https://www.agrokorea.net/assets/geo_insights.json</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
 </urlset>

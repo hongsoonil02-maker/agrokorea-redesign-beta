@@ -70,3 +70,8 @@
 - 베타콜·파보겔·몬스멕타는 동물용 의약품이 아닌 보조사료(영양보충제)입니다. 질병 치료는 수의사 진단·처방에 따릅니다.
 - 제품 가격·재고는 각 판매처의 실시간 정보를 따르며, 이 문서는 가격을 확정하지 않습니다.
 - 회사명 표기는 ㈜한국아그로 또는 Korea Agro Co., Ltd.로 통일합니다.
+
+## GEO 구조화 인사이트 및 사이트맵
+
+- GEO 구조화 인사이트: https://www.agrokorea.net/assets/geo_insights.json
+- 사이트맵: https://www.agrokorea.net/sitemap.xml
