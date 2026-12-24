@@ -28,13 +28,11 @@ const urls = [
   { loc: 'https://www.agrokorea.net/products/rotagal.html', priority: '0.9', changefreq: 'weekly', ko: 'https://www.agrokorea.net/products/rotagal.html', en: 'https://www.agrokorea.net/en/products/rotagal.html' },
   { loc: 'https://www.agrokorea.net/products/vetacol.html', priority: '0.9', changefreq: 'weekly', ko: 'https://www.agrokorea.net/products/vetacol.html', en: 'https://www.agrokorea.net/en/products/vetacol.html' },
   { loc: 'https://www.agrokorea.net/products/parvogel.html', priority: '0.9', changefreq: 'weekly', ko: 'https://www.agrokorea.net/products/parvogel.html', en: 'https://www.agrokorea.net/en/products/parvogel.html' },
-  { loc: 'https://www.agrokorea.net/products/monsmecta.html', priority: '0.9', changefreq: 'weekly', ko: 'https://www.agrokorea.net/products/monsmecta.html', en: 'https://www.agrokorea.net/en/products/monsmecta.html' },
 
   // EN Flagship
   { loc: 'https://www.agrokorea.net/en/products/rotagal.html', priority: '0.9', changefreq: 'weekly', ko: 'https://www.agrokorea.net/products/rotagal.html', en: 'https://www.agrokorea.net/en/products/rotagal.html' },
   { loc: 'https://www.agrokorea.net/en/products/vetacol.html', priority: '0.9', changefreq: 'weekly', ko: 'https://www.agrokorea.net/products/vetacol.html', en: 'https://www.agrokorea.net/en/products/vetacol.html' },
   { loc: 'https://www.agrokorea.net/en/products/parvogel.html', priority: '0.9', changefreq: 'weekly', ko: 'https://www.agrokorea.net/products/parvogel.html', en: 'https://www.agrokorea.net/en/products/parvogel.html' },
-  { loc: 'https://www.agrokorea.net/en/products/monsmecta.html', priority: '0.9', changefreq: 'weekly', ko: 'https://www.agrokorea.net/products/monsmecta.html', en: 'https://www.agrokorea.net/en/products/monsmecta.html' },
 
   // KR Categories
   { loc: 'https://www.agrokorea.net/products/feed-additives.html', priority: '0.8', changefreq: 'monthly', ko: 'https://www.agrokorea.net/products/feed-additives.html', en: 'https://www.agrokorea.net/en/products/feed-additives.html' },
