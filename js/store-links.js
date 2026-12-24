@@ -32,16 +32,6 @@
       naver: "",
       coupang: "",
       site: "https://parvogel.kr"
-    },
-    {
-      key: "monsmecta",
-      name: "MONSMECTA 몬스멕타",
-      desc: { ko: "반려동물·소동물·가축 장 점막 보호 및 설사 케어 솔루션", en: "Intestinal mucosal protection & digestive care solution for pets and livestock" },
-      accent: "#2e8f81",
-      naver: "",
-      coupang: "",
-      site: "https://monsmecta.kr",
-      vetOnly: false
     }
   ];
 
